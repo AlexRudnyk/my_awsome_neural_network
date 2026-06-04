@@ -65,7 +65,7 @@ class neuralNetwork:
 input_nodes = 784
 hidden_nodes = 100
 output_nodes = 10
-learning_rate = 0.2
+learning_rate = 0.1
 
 n = neuralNetwork(input_nodes, hidden_nodes, output_nodes, learning_rate)
 
@@ -73,7 +73,7 @@ n = neuralNetwork(input_nodes, hidden_nodes, output_nodes, learning_rate)
 # training_data_list = training_data_file.readlines()
 # training_data_file.close()
 
-# epochs = 5
+# epochs = 10
 
 # for e in range(epochs):
 #     print(f"Идет обучение. Эпоха {e+1}/{epochs}")
